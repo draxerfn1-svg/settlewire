@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T10:14:06.567240+00:00",
+ "generated": "2026-11-28T18:51:16.129636+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -3565,11 +3565,15 @@
     {
      "name": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2ROUXQwbGxMVlBCZTZDMndLT1ZYZTVNam9aOWdNdUxTdFFOSkEweTFmZFJoZm1TTWJmUlllQmZNV09ITjZiaVZGMXBCVWdXdWU2VEZtcFAxY1RRT3FEQy1YY0pOdjg4TEhsSDVCQUJSN1F6bU1MV3VKdGpjS0Z2OG5OMlZHYVhibXhsSnBBWVZvU2xmekFHWU9Yd0dCUTJRbGJ6Y1FCQ1B4clBCUVA1LUtZU1ZteW1BN3lEVU9RWEp2QQ?oc=5"
+    },
+    {
+     "name": "Mile High Sports",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ROGhWRkVhYkRBd1lXSEFiSDF6MnF3dHFvUkZPdlBFODNtU2hXZzI3SWZ3RVl0NDBNNWdGUUN3QjctS1VEZUFMOTd3YmJ4X1ppcG81cGhBUUN0ZjBERWF2bDVzY0cyOC1xYmRpcnpB?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-11-28T01:53:29.134571+00:00"
+   "updated": "2026-11-28T18:51:16.129636+00:00"
   },
   {
    "id": "0741dc215b0c",
