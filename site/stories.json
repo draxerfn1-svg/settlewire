@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:38:50.858945+00:00",
+ "generated": "2026-11-29T17:41:57.873856+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -519,11 +519,15 @@
     {
      "name": "Northeast Mississippi Daily Journal",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYW9xVl91SmRodG01MkNiYUlKYk1Bak9VUjFDQTlDczR0d095S0plUU1ZdVMwb3daSFhJTXVmYUJxSGRrdzRfOTVSa0Q4UDlEcThFWF9VWkxqLWNkNTR2UUN3Q2ZDQWR5VS1wSUZKZGhZWTdLT1lyd0NzVldPU0hpdlp2dG5LTk1GRnpIYzI0cThUSjRKcXJzVDBjN1E5MXl2ZTFNcmZpalV6NE9LeXhoWURfSXZxVklKTXhyTFgyc3ZIZzYy?oc=5"
+    },
+    {
+     "name": "The Atlantic",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTF5ZDJUaVI5NDBUcUd1NzA2cWpTcy1WSTMwS2lMSFNsSGdpaVg5VWZRNUwzODdrQzE2ZzRYZzFsaG9lRXMtZFlKZFV5V3RTV29tOEtqU3R5ejR3aHNMcUdvTGUtV0VxV3Z1STA2dkZyOHFyOUlaLTVaMTg1ZmNnTVJISTlObnVObjJaZFA1U0k?oc=5"
     }
    ],
    "published": "2026-07-14T13:46:05+00:00",
    "first_seen": "2026-07-15T11:44:16.723906+00:00",
-   "updated": "2026-11-27T18:51:48.005732+00:00"
+   "updated": "2026-11-29T17:41:57.873856+00:00"
   },
   {
    "id": "005a8d5e0c0a",
