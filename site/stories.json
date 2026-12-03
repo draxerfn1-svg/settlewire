@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:50:14.587186+00:00",
+ "generated": "2026-12-03T11:21:12.424099+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -3577,11 +3577,23 @@
     {
      "name": "Denver Stiffs",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTWU0QlBJbjhNenJEdWJPWFpKN1duN0JjWHd4V09YaG4ydElINFNpWEYyNkFicUFzSzNURHZ1cGVDLXNFUDhmTG1xbzFNSlhnZy1nWFloeGhvRXNRTktRWHhIWVZBcFdtSVNRZTUxZ3M4NUpVYTllV0VxMWFvVFFpZWlCeGttdUIyWWg4X3lkVjcxRFBBTU1rUXFPTWFMa09Ca1dCVA?oc=5"
+    },
+    {
+     "name": "Mile High Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVQza1NxUjM1TzduLVpqTXlPa1dWLVNLN1FRcE10VXNUTHkwTE04Zl9mVE5zamF0bVRtSGE5dV9uRnhMNTdSck5oOXJ0OF9EcTdJZW1haVJTMGNpMlZqVnRJa3ZvU3FVUmNiZWxlamtPQ3VUcTVKVkNYaG5nYzBWSHc1Zk1nc2NOanR1eHJoejZ2WGFWbzhNTFZCcUw?oc=5"
+    },
+    {
+     "name": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3g2ZzRZbnhvNXoyY3d2VHFxZVc0MW5EMUF5ZUlUTEJmR0pnYkNoYXpqSmJkY3FzWHFlNW5ybENidkpidVVHR24ySzEzVF9jTEdva2dzY3ZSeDlIbGtIaGhUTXNKbUlYazliX3oyMVQ1YmJnU1Vqbm9SQ1M5NW45c2ZfUjRCSmVzWXlSdnlhT3dsTERRUVJsRVpsQjZycnpzLXg3dzNDdlV5WmJ3X1g0R2Q4R0NrZ2VfWkxNSEMyNHpfbVVUMkV2WlZIcl9PSnVXc3c?oc=5"
+    },
+    {
+     "name": "TheLines.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PY01BbnRFQUJHZlJmQkl2Si1aalVBMGJYS0h3R25IUmd4UXc1b2dpN2JCbzZieVF2dG52YVMwLUR6RVgyaU8zMWZZUDBuRkhZNzJ6MGlGSVRDTWpyWjZpZFVEQlBWbFUyNExuOGxudmFaZw?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-11-29T23:59:51.190969+00:00"
+   "updated": "2026-12-03T11:21:12.424099+00:00"
   },
   {
    "id": "0741dc215b0c",
@@ -4677,11 +4689,15 @@
     {
      "name": "Daily Journal",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNUh4clhkUlZoME1zMTRlVkN5dlFDb1ZYVmhYdWNVcGFlUWNURXVjWWRGaGZiYURSQ3dOaEJPZEwwdXJuSTdmd2JlUTc3enNKbTRDZVdOSEdhU1V1bXVkZXhFRmV0OHJSeXRxQm05QTFiYlRhTHRic2RHSTVoRld5VzY5QUhjMG5XZzVEX2p1aGxkeUNxSGt2bDRPRVA?oc=5"
+    },
+    {
+     "name": "Daily Journal",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWdvT3pVT3pURGdPUUdrVVdmcE9oQ2otdU1qZGhSMllVTjI1ZmZmYUhVTFJLdU84SE40UnZUREYxeTdlNUQxMkRrUXBjZ0JEVEhQSlI4dTBydWhBMlp4MzhFS1Z2clNxcGlGZ0JkVGQybGZ1UmxtZXZsZ2ZwMnVNemNST2RhMko1M2d4TUVxS2FWMUN4dDRvRktrZEw?oc=5"
     }
    ],
    "published": "2026-07-09T11:05:00+00:00",
    "first_seen": "2026-07-10T00:15:18.401343+00:00",
-   "updated": "2026-11-30T21:15:56.800975+00:00"
+   "updated": "2026-12-03T11:21:12.424099+00:00"
   },
   {
    "id": "5184d5c5282f",
@@ -5577,11 +5593,27 @@
     {
      "name": "Crypto News",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oNlJtR0k0YlUyVGtTeEV6OC15X3RJTGppN3E2TjJKekFxWExFdU5YZU05R196ZWhmeW9MbUtBSUh1bFRlV282cVJmeXFWaFJXYU9TWWxrdmI0c2kySTFCanNLYnRab0RIa2piS3loSWlLU2FQcjBVdzBuTQ?oc=5"
+    },
+    {
+     "name": "Sports Betting Dime",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnQ4V0pHTjRLZFlRQnR5X0FUS2xBOHpjbWVMbUxJVmNqZTVBdFpFcXpOSDg4Q0ZZU2didnNMZmE2SWM1aEJwRFR6U2oxdFM5ei1QTC1CRkI5ZHhJQ1Z4ZGR5T2l2OUhTTVdyRVUteURzckEwOGxiMU12UmtHU1N4ZmN0UnJoT3A0QUtkbnp0ZUNNSWx1LXpMODRrVlVrZWMzOHZLZGRqY1U0LXY5NTNRcTgySkhOd0Zm?oc=5"
+    },
+    {
+     "name": "Gaming Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRDl5a3VYMGZ5Vmp1cERvWjNQLVJkLVA1X2t0b0pIQU1kNmFCMzlDeFFockRYeUZVbkgxU0ZkZ3Vlamw4QXpPMjFHd09jLWpqWVRiNnc5NWI2WGZBYjdzTnFwWmt6V3d1dnNFU19IWWt5bThOd0ZKckhiVTZzaVpraEFza3RtNy03N21GcGcxUWYxUHdMVXhTdmFZVmc3UlRKd0pVUV9CVjl0NjhXdnpGT1pHalVHUUxKYTM3c3B4emZnUVE?oc=5"
+    },
+    {
+     "name": "Sacramento Bee",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbUZOaFdlNFRQSVhmeFBVQVQ4d3h3alBYT0xUYXM0czc4LXVQcFU3Y0lLeVh3Q3NmUmNVTUNmQVR2eDVlTjBxUmRuSy1kSGhwV2JTRW1ZYjVnZFIxdHJlS1cxZ1RSMTFhdmUwcDZaYmFwQ05UekFFZXZKb2pUeG41dmdtSWlRMVc2VTJv0gGLAUFVX3lxTE51Zk1aT0JTMTZ4dEExRzVROTFVelRTTzNFb282MU5iZGpZbjIyMXQ4ZkhxWHhGVXJGNVBWMlU2d1doaU9HS09fT1U0Y0xLWjFCLWFBcjFIMHNxZU10c0dOTnRud1B4anA3dVZoZnNGY3pSNGxwTXNFVm1ZT3RQd3VHYzNFa2hMNmM0SFU?oc=5"
+    },
+    {
+     "name": "Ars Technica",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGhELUJOc2RCU083amVJWUc5ZmoxMlVLVVNRcVc4VDFDSUplMkFYNy01MEtXbDZVM0ZWV0I5Vk5BOUxvMnBicjAtQUVUZ1V0cDE3Z0FZd1k1VzFTTkN4WTB3NjZsc1FRQWJlbDM1Q25mcXFFVk56NXZrRjMwRHR3Y1l1TnhhaHVyNFpXb0NWeHo0VTM2UGdGS1lMbFhxTE9kcm1QbnNabWJiSXlUQVdqNkFqN3EyR1Y3WUE?oc=5"
     }
    ],
    "published": "2026-07-08T09:22:23+00:00",
    "first_seen": "2026-07-08T23:20:15.983884+00:00",
-   "updated": "2026-12-02T08:50:14.587186+00:00"
+   "updated": "2026-12-03T11:21:12.424099+00:00"
   },
   {
    "id": "9d7489a4cbaa",
@@ -5828,11 +5860,23 @@
     {
      "name": "MLQ.ai",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEZEbUNIRWpYY211Y1V4Smp4bXNaV3NyY3UtX0IwaEZCUE5OcFQ3RlBUVTMtTEFoa2QyQy1HSHcyMWVRTzRrVWVKcFBWMjJpQ2JYTmM3UzBITkgwc2VKQXRiVWtiR284UDZiVnVld004RHRqRnFhQlF0aDFGMmFpZDZsUnp0MWc4X2huZUVhQkJDa0RZQTNBMEFZMWNJZHc?oc=5"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSk1RVGF5MEdVaWFBTmdlSFhBQlZZTVZDZDBwTFljZjhNMjBZbFNhaW5YM3U2VFVabDdyR0dSOTd1a1ZWcG8ydjFoR2pBN05GdDZiRjRJcGJUUGhZS3RuaHR6YUdFSmJ5TmVKck9Wb3NGY2NsYnNPT0xVLXdXRHU2ODNSYmV6bDJaYk80cnBFeG5Dck54VkE?oc=5"
+    },
+    {
+     "name": "Legal Sports Report",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSFU3cl80WV80cmpTdDluODNRM214bzVoT3FIcnJVWGhwc3poUjQzUENlSWpMTkdhRVNvYVhvU0VrWTVyQWpwRW1jdHNiNElFN2dQZ3lXODh0dmNwbS1UanFrQkxZNUVzeW5iaW0yVGZxRVBrN0dNWGYyd0gySEZ4Q1FyY05pbGdySEhpZWU3NVpOOVNNUUFKN2x6SFY?oc=5"
+    },
+    {
+     "name": "RG.org",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWFscFZZRmRCc2JRT2pfOW5ZeEI2NGJacGYyZEVIYmZULUZnS2FiVS1UOGNITGNvbWZoUkpRNUZybnIwVDFIckJ6TlJ6bnpBTkZQWXAxNTQ5cm5MTXYzWmUwWVhBRm9idy1OelM2b3kyQ1JxdC0wYThzQmZISmtMemtsRkhSWld5RjNCUjduMmJiM3Z2M1oteWtPWmhPc2pTWXlz?oc=5"
     }
    ],
    "published": "2026-07-08T02:48:49+00:00",
    "first_seen": "2026-07-08T21:20:26.856135+00:00",
-   "updated": "2026-11-29T23:59:51.190969+00:00"
+   "updated": "2026-12-03T11:21:12.424099+00:00"
   },
   {
    "id": "7272f4c3dd2f",
