@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:48:31.209098+00:00",
+ "generated": "2026-12-04T16:53:52.903007+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -3601,11 +3601,15 @@
     {
      "name": "Russell Street Report",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjVQbTdXNVNjYk9jVEpKZTlqVXVFVFBsc2Z0OUhkRDJJM1NUano5NGN0TFU0eWRWWENqdE45Y2tRZ2p0UnM4SUpJaEZxalJwOFpvbzJOaHU2N0RicFdLVlJFdUd3c3dienRsTE1xekhPeVEtaW1MZ1AzdWRaMEt0TWlMbkxVMDFJNlBvaE9lcmdvWEt0eEJPWHVCMnJTTGVxVmlBb1hPUWE5QzRVekN1QmJqX2UwNjA3d3RCQy05TkFuRjBQQ29YOGdn?oc=5"
+    },
+    {
+     "name": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlBwcDNYXzg1LVhRTE9JT3d5Y01jbll0eWF6c1NaQUN5VnAxR0VaenFhRzRXRlMtQkxmcUNfaXpBZ3ByWTg1N0JwOVNvZzZhRkRnQjhCTmdfQUQ0Q3BZLTRIS2F2RTRHcjBtN2Vjbll5bHlHQW9xRmZKeEdaeG5feV9ZdGVobTlUZzFtMGRYczJqc2g5V09fMkZ2amt1UlJMdDFTRXJoTTZ5VWN3WG4zNjR1WU1kR3EyVy1lbA?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-12-04T07:48:31.209098+00:00"
+   "updated": "2026-12-04T16:53:52.903007+00:00"
   },
   {
    "id": "0741dc215b0c",
@@ -4334,11 +4338,15 @@
     {
      "name": "RG.org",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEtzSmc4bEpoSlA0UndzeUhMVWZobUw3Z0RWUEhvRHJycDFCYUVQd3Z4b2YzUGZwR3F2S3ZteW1JTEpIeDNrMW16aE45cERYeWdhRXl1bEhmVUZpMkp5YzVZRXdpbE92dWZTTnp3NjZ1TlJfNEJKUWNXS2djY3J2b0Q2cXRIWXdaNEhTV01NQVJmbnBXNHh2MmcxMG9pUlY2eWlJMjJR?oc=5"
+    },
+    {
+     "name": "Dynamis LLP",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWUJkZy04TDJLZVNFQ0R1aDlKX0JYcmpwSXNpWnQ3dElzU00tUVAydEpsRVJBQU9OSmlHTmMtUTZacDE4SjhKWDhVbGdFdi1IcW9SQWFVZEl5dTdkcHFXZDd1RHJnMXNVUEU0dDd3UVhnVm1Wd1BGeXN0R2c2TGJTemxNS0tlYXprbGFaeg?oc=5"
     }
    ],
    "published": "2026-07-09T19:11:04+00:00",
    "first_seen": "2026-07-10T17:56:54.895553+00:00",
-   "updated": "2026-11-05T03:26:04.561993+00:00"
+   "updated": "2026-12-04T16:53:52.903007+00:00"
   },
   {
    "id": "1679c91ffec3",
@@ -8371,11 +8379,15 @@
     {
      "name": "Everything-PR",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBcWVNd1dIZzA5dld0VTgteC0wLTlVUEhZTzBRZFdYV0lOLTVTNVc1ODA4SlV6cTEyeHpheWtCLXNyeU5ZLUFacmF6cDRqWUlsNmRRSkw0RUNNVE1kN3lQYmF6Zw?oc=5"
+    },
+    {
+     "name": "The Sports Geek",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzNU4yaDNnWXNGSEZDQUNwVHRDdjZ3a1NoZHlHYlNpaXFNM0x0aXh2NHhFSFk4Q3RxbG1DTjE2MktTNnlMdGZDeGR2OFBDcjNtV1J6RTVVTEhvYjVBekE?oc=5"
     }
    ],
    "published": "2026-07-05T19:42:37+00:00",
    "first_seen": "2026-07-06T22:22:47.953639+00:00",
-   "updated": "2026-11-26T15:00:59.432603+00:00"
+   "updated": "2026-12-04T16:53:52.903007+00:00"
   },
   {
    "id": "78d60a3d2552",
@@ -8518,11 +8530,15 @@
     {
      "name": "Deseret News",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1JhWTJidmNmanFhQVNrXzMxckZlRmEtcDc4MkFyNEFsVEp4aVBZTDl0czBGR1NlRFJkSkx0ZEpXN19IVV9LdXktRTZQVFMwTTVnWEtheE1obk1OZi14WUZSbkVOTjB6b2FmbGoxTG14VGtDalpldTZuMnBKcm14S3hWUjlqZkhZTUE?oc=5"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1NqMXV4eWpRMnF3ZzZDUXFuOVZOUUp0WTV2YWlxNG12LVNIekxmQ3JMOHZVMWhab2w1clVsUVRRa0ZaV1FSZGRiMXFyTjlUNDNvbWNfaXMzc05kZl9RMDc1dGh6dl9OQTAtYXZzV1N1dThHU0ZKY1g0a1MzRi1aRlFQdU9hWTFyZGhHWTZUdnJyT0hxSGE1OXd5UGhnOW9vSjRPNHNqLVF5cmdnSExmcWxvTjlLOVdjSFREa05mamVHQV9abzBJVHZGck4?oc=5"
     }
    ],
    "published": "2026-07-05T11:00:00+00:00",
    "first_seen": "2026-07-06T21:36:25.744148+00:00",
-   "updated": "2026-09-30T19:09:14.360002+00:00"
+   "updated": "2026-12-04T16:53:52.903007+00:00"
   }
  ]
 }
