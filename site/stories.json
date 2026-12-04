@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:21:12.424099+00:00",
+ "generated": "2026-12-04T07:48:31.209098+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -523,11 +523,15 @@
     {
      "name": "The Atlantic",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTF5ZDJUaVI5NDBUcUd1NzA2cWpTcy1WSTMwS2lMSFNsSGdpaVg5VWZRNUwzODdrQzE2ZzRYZzFsaG9lRXMtZFlKZFV5V3RTV29tOEtqU3R5ejR3aHNMcUdvTGUtV0VxV3Z1STA2dkZyOHFyOUlaLTVaMTg1ZmNnTVJISTlObnVObjJaZFA1U0k?oc=5"
+    },
+    {
+     "name": "PYMNTS.com",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0FHckNtZWtiZU41b2pDdXJ0a1RpdzAzMThfcWZhZmQwUUVoMnpqay13ZlR3TlI4OFE5Vy1YcG1xYlg1aHFraUxzV01uZHN5azZUeUJOTzhscUNlVXRfcjA0bFNUSUdWbVo0OTgyd20zcExjcWVHX3M1N0o4LUM1eGlLODM2ZDgxMzI0Wi0ydlFxN1ZwZGgzd04xY2toSGpkUkdQWHR4T0ZtSEVDc0NxZ1R1RDFXVVNUb3ZUMm5rT0JFX2ctTUtz?oc=5"
     }
    ],
    "published": "2026-07-14T13:46:05+00:00",
    "first_seen": "2026-07-15T11:44:16.723906+00:00",
-   "updated": "2026-11-29T17:41:57.873856+00:00"
+   "updated": "2026-12-04T07:48:31.209098+00:00"
   },
   {
    "id": "005a8d5e0c0a",
@@ -3589,11 +3593,19 @@
     {
      "name": "TheLines.com",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PY01BbnRFQUJHZlJmQkl2Si1aalVBMGJYS0h3R25IUmd4UXc1b2dpN2JCbzZieVF2dG52YVMwLUR6RVgyaU8zMWZZUDBuRkhZNzJ6MGlGSVRDTWpyWjZpZFVEQlBWbFUyNExuOGxudmFaZw?oc=5"
+    },
+    {
+     "name": "Denver Stiffs",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0I2cTdJS19zY0FtYnBrZWpmYTB3Q2RWLXR0Z1dlU0VfdnA5bk9wdnlBY3lodEV5YUFBaW5XV05HSTJzY0w3YWJUSHNYTkJ2MnlpcUZOOGZSX09TWW9FUkxtZmtRLVdzaWlPMEpJOEtjaFV2VWtDTFNQSnNrRV9lc1otR2lUTElzdXdXMldUQ05yWmhpaks1V3Zzc1FfSHl1ZHc?oc=5"
+    },
+    {
+     "name": "Russell Street Report",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjVQbTdXNVNjYk9jVEpKZTlqVXVFVFBsc2Z0OUhkRDJJM1NUano5NGN0TFU0eWRWWENqdE45Y2tRZ2p0UnM4SUpJaEZxalJwOFpvbzJOaHU2N0RicFdLVlJFdUd3c3dienRsTE1xekhPeVEtaW1MZ1AzdWRaMEt0TWlMbkxVMDFJNlBvaE9lcmdvWEt0eEJPWHVCMnJTTGVxVmlBb1hPUWE5QzRVekN1QmJqX2UwNjA3d3RCQy05TkFuRjBQQ29YOGdn?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-12-03T11:21:12.424099+00:00"
+   "updated": "2026-12-04T07:48:31.209098+00:00"
   },
   {
    "id": "0741dc215b0c",
@@ -3958,11 +3970,15 @@
     {
      "name": "WBFF",
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcW52WVhkS0RUYkF2eFMxQXM1NUY2T3NzLXNGOF9KWmV1M0V4d3hjWVJmTXdJbktJVFg3cHlNdmwyUF9KMUt1bEViak1oWkUtWS1iYzJ5VFFfQ05vcTNDckpWeVZKWnBmU21tQkEzVk40Rjd6RW00VllIYXFYb1U1OGE2WldEaWZ4a19zcHhvTEFZb21uUnZWa00xbjJjNXdBdFJOdmNvRlZOSnJqSmZjX3JtRFM4U0ExbVg0amtKVjlRWjNBMTN2Y2RxVVNXNl9Gd0hZYWVwaDJ5aEJXLVIzdmtOU3BTNzBYbHE3Rm1HQ29NbnZNbzl6M2xJRnRQZlNw?oc=5"
+    },
+    {
+     "name": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObDZIUXVjbERudkc3emRCV1VuVXRGMnNzQV83RmtyWnM2dHYySE9tRmh0VW11TlpVbXE2WlZsQTRKUnFFQ0ZzdDhxT29KdGp6SkZISXFrUVFKVWhlNi1NSGNBNllhai13aDdxZXdTcHZLbDJvZmt0SzJmcmhsM2hhQ3E2WGVGUWlxc2J0T25zdTVMaTFNX21zMnB3SWFUYWtWaXFvRm9zbkdlS1Fpa09ITnFmQQ?oc=5"
     }
    ],
    "published": "2026-07-10T07:06:19+00:00",
    "first_seen": "2026-07-10T19:47:30.401982+00:00",
-   "updated": "2026-12-02T08:50:14.587186+00:00"
+   "updated": "2026-12-04T07:48:31.209098+00:00"
   },
   {
    "id": "86cf3f74cb9e",
@@ -5872,11 +5888,15 @@
     {
      "name": "RG.org",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWFscFZZRmRCc2JRT2pfOW5ZeEI2NGJacGYyZEVIYmZULUZnS2FiVS1UOGNITGNvbWZoUkpRNUZybnIwVDFIckJ6TlJ6bnpBTkZQWXAxNTQ5cm5MTXYzWmUwWVhBRm9idy1OelM2b3kyQ1JxdC0wYThzQmZISmtMemtsRkhSWld5RjNCUjduMmJiM3Z2M1oteWtPWmhPc2pTWXlz?oc=5"
+    },
+    {
+     "name": "Focus Gaming News",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jdzVjTXdpa1lzaEhBbXVDU2hndG5TdHFTeWxacjhtbWhDNVNHNDF5Vzl5eTZsc1g3MlE2WW43NkpZZno1d1ZGRXBhN2lxT3BzajdqYV9XQXpSdUpkaU5sSFN4RzVXRnBTSjBhRDJWTFFrQQ?oc=5"
     }
    ],
    "published": "2026-07-08T02:48:49+00:00",
    "first_seen": "2026-07-08T21:20:26.856135+00:00",
-   "updated": "2026-12-03T11:21:12.424099+00:00"
+   "updated": "2026-12-04T07:48:31.209098+00:00"
   },
   {
    "id": "7272f4c3dd2f",
@@ -6550,11 +6570,15 @@
     {
      "name": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeXhjNVBtdk9fOFZkQVVQOVp6cUV0SkhnUFktekVoNi1RN3ZVcnEzNGVObEFKWnI1ZWtFWUJQWkNSdktwRGsyUGdoMFJjdUw0dEN2dW4yckRFemJVZzcyZ0xiUlBtRFVWT0J6Mm9qT3ZkeE9Wbjc2R0pyaXRINVBQUHpJeWpyWHBkR0xkbmV5ck50UldwdG0tSENXcTNXVjZaMTFGdFRHamlvU01JLWtxX1JzUGVvZFdYNUxnaHdSRQ?oc=5"
+    },
+    {
+     "name": "Dust2.us",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rdVd2SjJ6OUozaHNPa1lRaFM0LXZMUDAtVkl2d0ROTmxQMUdaSUNpUTdsVnRJNzJMcTNRUnJSZktaVDhhcGc3SERYb0FkRHlz?oc=5"
     }
    ],
    "published": "2026-07-07T13:30:59+00:00",
    "first_seen": "2026-07-11T03:35:02.416625+00:00",
-   "updated": "2026-11-25T12:39:25.604084+00:00"
+   "updated": "2026-12-04T07:48:31.209098+00:00"
   },
   {
    "id": "ed12e790933a",
