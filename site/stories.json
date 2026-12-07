@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T07:52:07.712438+00:00",
+ "generated": "2026-12-07T21:45:28.006759+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -527,11 +527,19 @@
     {
      "name": "PYMNTS.com",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0FHckNtZWtiZU41b2pDdXJ0a1RpdzAzMThfcWZhZmQwUUVoMnpqay13ZlR3TlI4OFE5Vy1YcG1xYlg1aHFraUxzV01uZHN5azZUeUJOTzhscUNlVXRfcjA0bFNUSUdWbVo0OTgyd20zcExjcWVHX3M1N0o4LUM1eGlLODM2ZDgxMzI0Wi0ydlFxN1ZwZGgzd04xY2toSGpkUkdQWHR4T0ZtSEVDc0NxZ1R1RDFXVVNUb3ZUMm5rT0JFX2ctTUtz?oc=5"
+    },
+    {
+     "name": "The Herald Journal",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaU1GYUtPdFhmNGNzZ3lOWHM3bUpOVURwQ01kUFBpWVVSbnpTdThoaV9hblhzcHdXb2p5LUdmblhWTDRCa1VSVEwzcTlKMThJR2t6Z3ppbWVITjhpZlA1V21iYTZZOWRQUkxqWEhmRkVDMnR3YmFZNmMxR1ZSRzhlWThsTVZ1MVE1TWdfakFRb0t0TkZDdlh3X3MwSXZNaURqSUhOX3YzaHRVSkxSUFdj?oc=5"
+    },
+    {
+     "name": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHo4RUFnYkF6Nk4xSzBqMUctaDZaVHdVemVUelFROEdldGtadlpCUWNGRTV2TDB2dVE0ZkFFSTlBMmxiRmxHTi1RNXQ3OVZ0X2lwWjlYaWNib2F3UC1mWjdYYmFkZ3VQQ1BzTEJfRjNtcEMzeVFsRUl1aWxWbi1sQVVyd2FOTkV4bkFLODNVYlU?oc=5"
     }
    ],
    "published": "2026-07-14T13:46:05+00:00",
    "first_seen": "2026-07-15T11:44:16.723906+00:00",
-   "updated": "2026-12-04T07:48:31.209098+00:00"
+   "updated": "2026-12-07T21:45:28.006759+00:00"
   },
   {
    "id": "005a8d5e0c0a",
@@ -3621,11 +3629,15 @@
     {
      "name": "Crossing Broad",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnRMUWxJbUUwSllBNTFremV1Unl1WGJuYXNzYVYzTzNxWVhrT1c0UVY1djVmQWcxLU5yWDdlbU0weUVVRUR5R3BHWGoySDJGeDdBclZ5dUhncUgyOTd4T1B5NmVQMVBZMjlEcm1vU09YenRIbnVjVm1adDFYOWdRN0x3NWRhd0FSSkZ1QWk3eGp0UkdiOUN0N2dHRnlzYW9yaldRTlBnN1pMa2NNTUtGck8tR3NUOHZLTTg4?oc=5"
+    },
+    {
+     "name": "amNewYork",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91a040MnJBdWgxQmxPRE15TmhtWDVfZ1AyOEVCYlpLeWpIRXhaNGp5ekRhWG05ZEJ6RkFIX21sdjVCcHBGQ1FWZXgxd2hwaHhXVUdxRlRVS3prN2ZSbFZNbFJ0Z1N6LW51NVNHRkl3?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-12-06T16:59:41.835070+00:00"
+   "updated": "2026-12-07T21:45:28.006759+00:00"
   },
   {
    "id": "0741dc215b0c",
@@ -8049,11 +8061,19 @@
     {
      "name": "WLUK",
      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOQVBqV3hRRXdRZDI2U25ZQTViaFNkUnM5dmJuNk5TNkZzRVdwd0I3Q2laZTYwTUw1RDg3QXFibnFMMVJreUZvYUJlang2eTlFcHFhQ0FIYkU1aXF3dC1jYnpINW5PQThMbmREWm8xWjkxZG9RY01wU2ZSdGs3b0dJelowQjJDSGszZTJndWpENGw0VnFvU0R4OTkzOU4yMzFZU1M5UUd3emdIWDNNcUhiNzR3X0pXcGYzQmVIN29fTERlSG96QjhzNWVESW5OWDJJeFFETkpPQzVqb3VWajZwOEtxSDNJN2FQYVZtbkd3b20zR2dqa1c0Zno1S0hUUnVsLTluVXc5bFFXVVFVU3lHWTJ2TXNXTVNad090S0pfbW9KMnU0VkE?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVZxa1dXTVJMNkZVYlRZZ2NEUXd5VnRDU2NOUTRGWm5qcGZzaVBwWGVlajhEZTctSkhNSFVmdVJ4X0hhZXgzQldLMko1eElWWVlFM2szMHFlbUUyVGp1WnpLQTM0bzl1TDl5ZVE5MjRDTDZWeE1XNnloQUcwbDFRV04xZVp0aEItTklxWGFLbWE4MXdNQWxRVmpsWEFHN1nSAaQBQVVfeXFMTy1XWDlETFAxOVNWc05iTXJzdVowWi1nQXd5OXZOU18wc1BqQWwtTGZoRE90Y3E5Y0ExZDc3bUk2Nm1yTG1XM2NZSXVvSEZSMlFtUkNEMUhUanlBR2VjMG5wdEs3RDBiZVVsUkpPalJTVGpRNVVUNzU4TlBqOVF0YW5DTktRVVRCZU5Gc2lCSzNWZy1FUU41OXlfNVdzZ0VxdUgtOHQ?oc=5"
+    },
+    {
+     "name": "FinancialContent",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMExoQ053SUdwUU9PRGxwSngxVF9NRkI3eG5iZWgxXzE3Y0NFQ0d2MXlXSHdsN290WFRwVXc1ZUVFY1VUYzBEVGlNYzZNYjI5bE9pUTN0ZHRqcm1FbkxPWmp6OEdjUklNb2laWFJoNElKd0hobmtIbVNIQ1hiaTZGMGdqOHdwSlVuZmxXN0g0NFZzWFgyT1RxYURsQ0FIeE1WdDFtRnE5c1htWTJDRHN1dzFBNFZtOGJHNllKRDFXY2Fvekppc0twd3cxa285cDRGRzZ4QzZabloyUQ?oc=5"
     }
    ],
    "published": "2026-07-06T13:24:19+00:00",
    "first_seen": "2026-07-14T09:14:21.295930+00:00",
-   "updated": "2026-10-29T20:12:46.255661+00:00"
+   "updated": "2026-12-07T21:45:28.006759+00:00"
   },
   {
    "id": "1d484074c246",
