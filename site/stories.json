@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:45:28.006759+00:00",
+ "generated": "2026-12-08T07:36:05.032793+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -535,11 +535,15 @@
     {
      "name": "The New York Times",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHo4RUFnYkF6Nk4xSzBqMUctaDZaVHdVemVUelFROEdldGtadlpCUWNGRTV2TDB2dVE0ZkFFSTlBMmxiRmxHTi1RNXQ3OVZ0X2lwWjlYaWNib2F3UC1mWjdYYmFkZ3VQQ1BzTEJfRjNtcEMzeVFsRUl1aWxWbi1sQVVyd2FOTkV4bkFLODNVYlU?oc=5"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzNWVHhzZFRBc3QtNTBBUjlMRDRVbVBRbEJPNnFCbVNta2doZzV3Y29lWnQ5Z1FIWjUzcVVWQUF1MVUxQXZMVWt5X2dmLXljTXVRcWR6RWM5QmZOTHI1TlFGQk5hZlVLRGNuQlZWMl84bF90aG5faWJmM3NqcjZEVlVJRzZNZw?oc=5"
     }
    ],
    "published": "2026-07-14T13:46:05+00:00",
    "first_seen": "2026-07-15T11:44:16.723906+00:00",
-   "updated": "2026-12-07T21:45:28.006759+00:00"
+   "updated": "2026-12-08T07:36:05.032793+00:00"
   },
   {
    "id": "005a8d5e0c0a",
@@ -8069,11 +8073,23 @@
     {
      "name": "FinancialContent",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMExoQ053SUdwUU9PRGxwSngxVF9NRkI3eG5iZWgxXzE3Y0NFQ0d2MXlXSHdsN290WFRwVXc1ZUVFY1VUYzBEVGlNYzZNYjI5bE9pUTN0ZHRqcm1FbkxPWmp6OEdjUklNb2laWFJoNElKd0hobmtIbVNIQ1hiaTZGMGdqOHdwSlVuZmxXN0g0NFZzWFgyT1RxYURsQ0FIeE1WdDFtRnE5c1htWTJDRHN1dzFBNFZtOGJHNllKRDFXY2Fvekppc0twd3cxa285cDRGRzZ4QzZabloyUQ?oc=5"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazZSakExSjVQU3l3WEVHc2NJR1VVR1lRLU53alYzbkN3WkZLamVWQ1lkd1lpRW1mMU50d2cyaEYxU1VhSHc5U1hQb1poZjZQbHRhVW5PRk5xalM1Wm4xcTJnRUtpNWw2MzJvcFY4QVliVTJMZzJwRFZweWg5WXJpQWpPUQ?oc=5"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xU3V1U1dENVg5OWdtTHIxemdkR25tbFNQRmlLellsMG1wQndyS2Jzam1pdEJSLUdNOVBOdWpsQ2ZPUXpYbk1MUHdrdVVaUjctbTlTY2pB?oc=5"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWlZczJ0TzVBVzVaeEE2UnA4dXRubE1VVDktNm9TSlI5SW82N24tNkpRa2MtakxDZFdkMG1LYnlzOGFqOXU0MkI3M0hobnhyaDZILVc1MGMtZGktcXdHV2w3MGVoaHZQYlU1NzB3ZVlXOGJQWUg3TWJUVXl4cncyOEJVQmlOU002ZWtqc1h0TGNLRG9YVlpIbnRodm9Fdw?oc=5"
     }
    ],
    "published": "2026-07-06T13:24:19+00:00",
    "first_seen": "2026-07-14T09:14:21.295930+00:00",
-   "updated": "2026-12-07T21:45:28.006759+00:00"
+   "updated": "2026-12-08T07:36:05.032793+00:00"
   },
   {
    "id": "1d484074c246",
