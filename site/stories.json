@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:16:49.468991+00:00",
+ "generated": "2026-12-09T05:34:55.350711+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -3637,11 +3637,19 @@
     {
      "name": "amNewYork",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91a040MnJBdWgxQmxPRE15TmhtWDVfZ1AyOEVCYlpLeWpIRXhaNGp5ekRhWG05ZEJ6RkFIX21sdjVCcHBGQ1FWZXgxd2hwaHhXVUdxRlRVS3prN2ZSbFZNbFJ0Z1N6LW51NVNHRkl3?oc=5"
+    },
+    {
+     "name": "Mile High Sports",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pTm9Zc1Jja19NZDJlR2IxS29BbVE3bl9Od21rVGVEZXdoNUdIaFNpbTk5R3JrSzNPal9La0cxNU8ydE0weU5oOFloT1d2U3JSYkd1MHBXSnlrOFJzQjdOT1cyS2ZKb0RiOXVZLQ?oc=5"
+    },
+    {
+     "name": "AL.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVmtZdl9MOHpXM3RnS2xSckFTcG5HUGl0bDdNZC1nTFZDOENET3RnUE15WFRyU0p3ZUpNU0FORHZ0VFJkay1WLWtDSFU4bHN3cTdhbzczVzFhTUFQR1Z1Zi0ydTBiUlktNkIzeV9RVkxkbnZNSHg0LWJmbTJOODZvTU9ua0tublFVQ0dUWTRiNFlucmREWmxnQV9OOVQxVjAtejJPdVY0ZzJVZE1IQ2djZldTS1B6VDUyRVM3YmgtQjY2dw?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-12-07T21:45:28.006759+00:00"
+   "updated": "2026-12-09T05:34:55.350711+00:00"
   },
   {
    "id": "0741dc215b0c",
@@ -3820,9 +3828,15 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZlREc1RiekdRWk1QU1c2VEljdXNhMmpLOGswWXFzUzlqYjRiQ0VyYm1PbE1Qa0NNUmljMDhIU0dLQVlGZmhxR0xQRThsZy1MdHVjbWNtVWVMZHBIM2lxLVNUdkNtVlZ5YUd5Q3VRVUVyUmVuaVd3dlJuTHpjZnIyYTduUHVUMVVSZnF0Q2dwZGtoTmgyWUc5TUdGaldMa0gwOVhWYkhqRV81eU9OQ0pNbjByZG1FeDl5akppeDVnTQ?oc=5"
    },
    "source_title": "Kalshi court loss shows federal approval cannot erase state barriers",
-   "also": [],
+   "also": [
+    {
+     "name": "VitalLaw.com",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUHNTRHVyUWVtQk93cl9wTXdFRDRJN09PcWw1MnBGLXBkMnNBTjk3Mkp5M1NzUW5jOGRuQkR2THBMbkR5UUFPeFd6TmdNQUlnOTBuUGs0OTdXaHQxWlUwUzBxNFpxTUE0SEVkWmFvMmdhbVk5R2RVVFdIVVlvQnBMWGo1VjBPdVlSMVBXOXYySEw3alE1OF9kZFUzSTJyVWZES1NXZnpSR21ZRFVYU3pBenI0WU14YlA0RGk3MkxuSTdiUGJmcDJBa2hjVWRSdm9NZTNaTzVQSjkxMUhnOE5rS19PZTBXdmlBRjBRRDZaSk5oaUY4Q1loVnppZDgtWVFBTmVZNA?oc=5"
+    }
+   ],
    "published": "2026-07-10T10:41:29+00:00",
-   "first_seen": "2026-07-14T09:14:21.295930+00:00"
+   "first_seen": "2026-07-14T09:14:21.295930+00:00",
+   "updated": "2026-12-09T05:34:55.350711+00:00"
   },
   {
    "id": "9ad7a6a26958",
@@ -7829,11 +7843,15 @@
     {
      "name": "Chiefs Wire",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHBTcGJYX3pKbjNRYnFCVG13eXd2Ny1GTmt2VDFJZzdxdkZ5RVozTGhBbklmZzRsdnVDbV9FR3dOd1d2OHB0STNDUncwR0JNWWk2VWlfUi1kRE0zX0psbzJnejM4bzZ0TTcwakV2dlBpRjBaR1BLX0ExelRJaURLMkxMOW0tUkViQ2ZrRVplc0R4dWEyS3k5RWdtUXNzUUVYTXllTTN3?oc=5"
+    },
+    {
+     "name": "FOX Sports",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DdU1XbHhITC1oTTVjaV9QVEdBd3JzSFc4NWdUNjc4X1N4TjRXcjZncDBhTG9haGp3Tk9aWjdzM1B4TXJzVkpLMjR1cktpVGdBeUIyamtqYWczRGRjS1ZBdTYzcEtkMEg1U0VlSEs5aEJLTXBlblHSAXZBVV95cUxOU2RHQzBXZGxXT05Id1Y1dkhCWXotNW1jeHFWc1ZDN1h5dnQwdmYxSVNCX2QxWE1zNTJHR3FpM3NNUFJCMkljczItcXh0NFJCMnhtU296S0std3VrOFIzRmV3eHdDYVFoREFtMmRRcWJkR3Y4aHp3?oc=5"
     }
    ],
    "published": "2026-07-06T19:52:33+00:00",
    "first_seen": "2026-07-07T20:56:01.664846+00:00",
-   "updated": "2026-11-12T01:28:17.277200+00:00"
+   "updated": "2026-12-09T05:34:55.350711+00:00"
   },
   {
    "id": "3b83809e121a",
@@ -8085,11 +8103,15 @@
     {
      "name": "The Defiant",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWlZczJ0TzVBVzVaeEE2UnA4dXRubE1VVDktNm9TSlI5SW82N24tNkpRa2MtakxDZFdkMG1LYnlzOGFqOXU0MkI3M0hobnhyaDZILVc1MGMtZGktcXdHV2w3MGVoaHZQYlU1NzB3ZVlXOGJQWUg3TWJUVXl4cncyOEJVQmlOU002ZWtqc1h0TGNLRG9YVlpIbnRodm9Fdw?oc=5"
+    },
+    {
+     "name": "Las Vegas Review-Journal",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdGN0cUFMdGZ4eW5KZ1NEY3Z3bVFvX2dWcXZWR1B3MmJ6cXFXdlFQZC1RLXV4VjF5X1ZuMWhwNmw1bGFwUm1SdEtxUV9LdnRkU18yTldFci1ER1EtOUprLUNRdXBnQXptN0hnS3VjQWVxS2p2Zmk4ZnU1aUVadWg5b0NuOTlLaWU5eVJpY3VmNWJXalpnQklULURGSTRVQWdnQWFZanVzSndUd0V2TTdpR3V2OWI3QXFqQW9kV2djOHd3WlROMEkzMVFtcGM2QVMx?oc=5"
     }
    ],
    "published": "2026-07-06T13:24:19+00:00",
    "first_seen": "2026-07-14T09:14:21.295930+00:00",
-   "updated": "2026-12-08T07:36:05.032793+00:00"
+   "updated": "2026-12-09T05:34:55.350711+00:00"
   },
   {
    "id": "1d484074c246",
