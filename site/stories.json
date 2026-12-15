@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:43:10.848007+00:00",
+ "generated": "2026-12-15T04:56:59.020291+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -4558,11 +4558,15 @@
     {
      "name": "Route Fifty",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHZnRlRSQjRUaW16NUNVUFhWNWkzMFVuRFg5bkgxTm9tNGVUQVJvRXNKX0hicGJPMVAySnNBMUVObFBUcW4wTmxDZ1d3VXRWbkVrem0yeklmQmpuNVdURm9weVFEUGVsdUIwSFRLb3RQenRNMWZPSVhVdTRJVDRxQTNCY193U0VXTzFvRVdMbk8zbVNLNlBORzd3dEo4SkVzMnV1SGM4ODl3WEhCZnQ0VFBpaW1kUQ?oc=5"
+    },
+    {
+     "name": "DefenseScoop",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmx0YnVySkxFM1RnWl9mVFpRdHUxV0lSMTBqb3NfQ2lfVFVIbEhZLVFNNWJlTFVrbENRRTllM29ISjYyVXMwcEVINm5tcXNFQkJqUWc0SlY1dVF3d3dyQTlBSTVRTXJpTk1ickxTSmRsS0Q0UWNaWnNHLWY5ZlBRYzhCYnZnN044a29GNl9rZkg0U3RzWjhzVFZqUlo?oc=5"
     }
    ],
    "published": "2026-07-09T17:35:30+00:00",
    "first_seen": "2026-07-10T12:07:30.143112+00:00",
-   "updated": "2026-07-16T20:08:46.193569+00:00"
+   "updated": "2026-12-15T04:56:59.020291+00:00"
   },
   {
    "id": "44539d636c53",
@@ -5715,11 +5719,27 @@
     {
      "name": "Ars Technica",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGhELUJOc2RCU083amVJWUc5ZmoxMlVLVVNRcVc4VDFDSUplMkFYNy01MEtXbDZVM0ZWV0I5Vk5BOUxvMnBicjAtQUVUZ1V0cDE3Z0FZd1k1VzFTTkN4WTB3NjZsc1FRQWJlbDM1Q25mcXFFVk56NXZrRjMwRHR3Y1l1TnhhaHVyNFpXb0NWeHo0VTM2UGdGS1lMbFhxTE9kcm1QbnNabWJiSXlUQVdqNkFqN3EyR1Y3WUE?oc=5"
+    },
+    {
+     "name": "RG.org",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0c4MEwzREN4QTVheHlRQWcwdTRjRUVpV1JveUdVdmhaX3ptbTQwOTFKMS1CalB1Y0swZ1BJRkJHcGFKc2lmbXl0TDlhRGE4WkVMdGdwWWJRWHZPbm5HRGNGM2E4YmJzS04yOXpzcDlYU2FFV1Q2UGNIZTFKVWFnUDBqaTA1SEVYY3dVTHExbmtYLVV6cXEwakszVGVwSWlsWFZtc0UtZlc?oc=5"
+    },
+    {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QeV94d0tocWJ3UkZBZk5YR0NPTVlDeDFFZkFXZ2tiT2F6bnF6ZU9FWUtuYWdTUkN4Qmx4MlhtRFRaWnJMMXpaVnpMZDFIdFFZZ3I1OTQ4X0tiSWRrbTc2RXJQdy1HSUN2YlU0RnU1R0ZuVjZ0WG1NS0NWUTkwQQ?oc=5"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uMUJWc25zN2lLdjgzRnl2RFRkeVFQblhKa2ZGMHkxWnJDVVlCaGxfTXR0bkxWVS1EaFJoWThZbGZhUTNaTWVHbC1yVTVacEh4NDdDSTdR?oc=5"
     }
    ],
    "published": "2026-07-08T09:22:23+00:00",
    "first_seen": "2026-07-08T23:20:15.983884+00:00",
-   "updated": "2026-12-03T11:21:12.424099+00:00"
+   "updated": "2026-12-15T04:56:59.020291+00:00"
   },
   {
    "id": "9d7489a4cbaa",
@@ -8151,11 +8171,19 @@
     {
      "name": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLVdYOURMUDE5U1ZzTmJNcnN1WjBaLWdBd3k5dk5TXzBzUGpBbC1MZmhET3RjcTljQTFkNzdtSTY2bXJMbVczY1lJdW9IRlIyUW1SQ0QxSFRqeUFHZWMwbnB0SzdEMGJlVWxSSk9qUlNUalE1VVQ3NThOUGo5UXRhbkNOS1FVVEJlTkZzaUJLM1ZnLUVRTjU5eV81V3NnRXF1SC04dNIBpAFBVV95cUxPLVdYOURMUDE5U1ZzTmJNcnN1WjBaLWdBd3k5dk5TXzBzUGpBbC1MZmhET3RjcTljQTFkNzdtSTY2bXJMbVczY1lJdW9IRlIyUW1SQ0QxSFRqeUFHZWMwbnB0SzdEMGJlVWxSSk9qUlNUalE1VVQ3NThOUGo5UXRhbkNOS1FVVEJlTkZzaUJLM1ZnLUVRTjU5eV81V3NnRXF1SC04dA?oc=5"
+    },
+    {
+     "name": "CommonWealth Beacon",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXBOQ3MtWTZLMmMzd1BuamlzeFJrcjVoQUJweExUTC1qUl9yUjhCYTF4cFIwVkRBSU5ZVko5ajNqcGVBVENMcnQ1ZU1tRG92ak90U0pNVDB4QXRWUS15VWFqYjRHeG5vWVNUQnE4T3dMbEo2MlBtZ2ZfZUdFT0xBUTRHdWhyU3VFbUg3ZUEzVENaenhISC1WMEpTN0NrTkl3LU1jZUVXUQ?oc=5"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90Qmk4RkVVdzgzYkxCQWpyTi04czZ4bkFGTVJPLVo0UER6M1JxVTVyY01oeGdMT0t2NVpqNE9LMEswdkJQcXZmbFhkRUR6ZXlYSHZyTml2X1ZQa0pEQVh0bFBuUWdBb1RxNDA2SUlFZm5MT3Bxbmc?oc=5"
     }
    ],
    "published": "2026-07-06T13:24:19+00:00",
    "first_seen": "2026-07-14T09:14:21.295930+00:00",
-   "updated": "2026-12-11T20:43:38.232082+00:00"
+   "updated": "2026-12-15T04:56:59.020291+00:00"
   },
   {
    "id": "1d484074c246",
