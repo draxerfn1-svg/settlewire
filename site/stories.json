@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:02:13.816148+00:00",
+ "generated": "2026-12-16T12:16:51.212244+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -612,11 +612,15 @@
     {
      "name": "NewYorkUpstate.com",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnlDRk81MmZ2YWJGeUs4ZDRzS3FwYUhDbEFaYUZxdDlOeVJvbGRxU01meVNoR0N2VzdOSlZ2Y3F2YVlyc24xNFpJSkdfR0tHYmxwdFR6UUdHR3YxdzFYbFF5YldMdUVnT0o0dTFEN0FmSGR0SjNuZi1SanBBckt4aDVRSEI4VTJDS25LZTdNTVpzalI1NTVBSWtZckJ4SXFqc0dEYWlNTXBUZThULXlVQU1rTQ?oc=5"
+    },
+    {
+     "name": "AZ FREE NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGaXRGeFZnQTBQM05uOGZvYW5CX2kyNjVmLVVIZ05lRGVDZm1GZjF5dFlKRFZrRzVENnEwTGdZQXN3RlJVRDhZSnhrckdCaDQ?oc=5"
     }
    ],
    "published": "2026-07-14T13:45:00+00:00",
    "first_seen": "2026-07-15T09:19:11.371834+00:00",
-   "updated": "2026-08-14T18:01:42.685919+00:00"
+   "updated": "2026-12-16T12:16:51.212244+00:00"
   },
   {
    "id": "4dad88dfb4af",
@@ -4052,11 +4056,15 @@
     {
      "name": "KQED",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONHNPdl9raHo0WjMtUG5raS1Dc3dqNFJ5Vm12QlZOd25oVDRkLUVwTGxCYnZsV0R1b0Y1d0dwbjl6akc1NlhEQWVPaVY2dm9RbkF6N0UwcE1yLUhuR1BUMk12YkhBX3dkVWdkWUFUdzBSS1VJSUJGR3AtUW1xWllpNlZjZko0UzJDdlNOV2NLa3E4dGtBd1hGS1pzLW1lSUVM?oc=5"
+    },
+    {
+     "name": "PYMNTS.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHBuQklObXB4VkpjNTZ1TEZPcXlrRUxPX1gtQW9KQkxmdV9FODhwTE02Nl9mdnp2RVhnNnMxbnQ0cWpvbzNBcUI0QVpkR0NFWF9xYVZNY2pmSkI1UFF5clBDSWVZbU5JSkE1cUNhTEtKRVllOTdkU1RGYVMtTUlxUUFJMWFDb0tyR2lucUMzdWpYV180ejk2RmJvalR0UHNPczdr?oc=5"
     }
    ],
    "published": "2026-07-10T07:06:19+00:00",
    "first_seen": "2026-07-10T19:47:30.401982+00:00",
-   "updated": "2026-12-11T20:43:38.232082+00:00"
+   "updated": "2026-12-16T12:16:51.212244+00:00"
   },
   {
    "id": "86cf3f74cb9e",
@@ -8203,11 +8211,15 @@
     {
      "name": "WWLP",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHM3TkhsNlFLRXNWUEdxTG1IbTNEbTBWRXRKZEdFMDFUQnR4U0pPRUhsRmlmMmZUdXZWczE1aG5JN0lGRWxOeGhHMWxtTEVxanpYWFJmVnRBTTBrUEgxNVhCYjk5NmxaUHhlWFExQXdwTk9FYV9jeDRmN2t6RXdDZzJKcnd6QnBnN0lqNGtLVkxoZGE1YkU0WHNEWUdqMy1NQk1WSUtzUWZ5a01vQXF0NWNKbnVFWVVVUWUw0gHAAUFVX3lxTFBLUlJqLUlpN1l3UElBU2pNc3B2WEpYX2JtbTBlam0wMXFmM0FNRlMxTl9MbnBpMjd3a2NEeWprRDQ2SkViLTd1V3J4SEdqQzZ1Snk3OVFZbG5vWU05RThXa01Ba0UzTUtkZDI5TEJ5MmhTZDNBVzZKSDMzRzZsSmo2NlNwaTQ2blF5cGlldGl3NHZpbkJidE9YZGU1aTh0a2VuYS1SZzlkd3l2TDNwOTB4U3VpTDdqWXpxUEZlVll3WA?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQUkwQmJvQ2ZaYmV6b3hFbGVXV0kycFFzRVBXOElCMWtnejFtZm9maTVkdE1PdS0yR21YVkw2SWlRa3R0a18wYkhxUjRxbVdhYjlQZU5xUWpyX1N4TUJaT2J3Tm1KeW1DbmhkQ1NiN21oV2EtOWxCeFRfc2cxaU1LbktkZWxtbHBVV2RDU0Y2UVhMZE4tcXgwU1cyeGY5Z3dfelZ6SmZ5QUw?oc=5"
     }
    ],
    "published": "2026-07-06T13:24:19+00:00",
    "first_seen": "2026-07-14T09:14:21.295930+00:00",
-   "updated": "2026-12-16T01:02:13.816148+00:00"
+   "updated": "2026-12-16T12:16:51.212244+00:00"
   },
   {
    "id": "1d484074c246",
