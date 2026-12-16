@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T04:56:59.020291+00:00",
+ "generated": "2026-12-16T01:02:13.816148+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -3661,11 +3661,15 @@
     {
      "name": "Mile High Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdERFYVlROFVfQlI0Vm5XQk1PY0pvSWF6bW04Q1pVZDlaWE1rX3pWMTNpa2ZkWHhKMUxHUXV6QnJmUzZYLVVqbENxVkZpRjdXYmlfVlllelowN3UzVWVObDhWYjJtbGpEdzdZa2JfcFJUN21reEZVUy14Y2lxZkhwdWZDRnpPVzJLX1Z4Q0lzUVpURGJjV3BKSzNwWlA4ZWJVeDktaQ?oc=5"
+    },
+    {
+     "name": "amNewYork",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ScTBqd19DSTZzLUIwa1QzM3M3aFpoUU12VkpHdXJETUI2dTZrR04xcVo4VllKb2JyYTRFVUFaWW9kTXBBVkZJNFRJeUNvbFNVOF9OcnVsSDhBLTBnc2JHX0FwMWYwcC1QMFZVZXBtRQ?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-12-13T02:46:01.454642+00:00"
+   "updated": "2026-12-16T01:02:13.816148+00:00"
   },
   {
    "id": "0741dc215b0c",
@@ -4359,11 +4363,15 @@
     {
      "name": "Inquirer.com",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb09lM1JLeHJTeVJCZzVLSFdEajlpZkpkcnJDWjczSTdRX1V4eVFaVVMwQTdBTUxQR29MMmtsUDFRTDhwWU4tU3ppUkJSbzg2S3hmT2JCdUw5RWRKRlFUNnhWeVdUVjFuaElWMkxFRndPU2RkdHFZLTZuQ0VsUlM3TjhPUHZubzQydmwzZ3lvUjRsekFGSXpaYnZqRmZDOEM3ZnNaSGxidTBka19RNk9vajdGWQ?oc=5"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTkdvU01ZamloTXZPUjhfZkJUbng5cDRyX3RlTXRGci1RUGo2NlF0T3VELUM2VGhOUFFWcWdzbGRlZmVhd2JhaE1ocjd2ZXJSUUlmN0I5dU1VaFRQZXNRX3ZWSzlwMlUzeDVlODVydk9YcFVrU1FNYmI2SVN4MWhEOG13?oc=5"
     }
    ],
    "published": "2026-07-09T19:57:00+00:00",
    "first_seen": "2026-07-10T17:56:54.895553+00:00",
-   "updated": "2026-12-13T17:25:53.954689+00:00"
+   "updated": "2026-12-16T01:02:13.816148+00:00"
   },
   {
    "id": "5f8facee2c9f",
@@ -6518,11 +6526,15 @@
     {
      "name": "Semafor",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWG5wMlFKbmhDdTY2elFxZ2doLVRIQUlzMlNIbDBUY3pmb21pTC14OEU1Zml5amRldGwwRGxVZ1pnaF9WeExvWlVna21XRHFleGRDSktvc2NMTVdNZ241NkFOTDgtUjNtNE1GTXdCSjc1enRzVW1vT2tqcFBhSEVEWDVKUQ?oc=5"
+    },
+    {
+     "name": "NEXTPredict",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNek83akp5TVFLdzRXN2dNUFRhUWxLVkV4MlpqdjdRMndqUFhXOUZrOGxHZ0gwaXBzT2ZBZGw5Qy1HVi1GOTNtbl9iQ2dSX3BVLWY5bWMzc2lQbzNKT1FLc2RRTUoyR2VtMzdSbmtQNW5BdmJwWXMxbzQ3ZGxRa01nYU1SX1B3SnYxSEtWbE0xOGJKZDg?oc=5"
     }
    ],
    "published": "2026-07-07T16:36:49+00:00",
    "first_seen": "2026-07-08T17:48:48.993577+00:00",
-   "updated": "2026-12-11T03:18:27.855519+00:00"
+   "updated": "2026-12-16T01:02:13.816148+00:00"
   },
   {
    "id": "cb28880381d1",
@@ -6692,11 +6704,15 @@
     {
      "name": "Dust2.us",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rdVd2SjJ6OUozaHNPa1lRaFM0LXZMUDAtVkl2d0ROTmxQMUdaSUNpUTdsVnRJNzJMcTNRUnJSZktaVDhhcGc3SERYb0FkRHlz?oc=5"
+    },
+    {
+     "name": "CCN.com",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbklUcktOS1FwTnZVX3ZvblAtSk40NnFqbVpiemh0M1M0OUQ5MC1YMWg2RUNYNDJkWkhUcDN1Z0FGY2FaZlBfNDFGbW1rVkh2TERwT2dOTFNYWlZZS1dBaTNZdFhwWGNPbzhUOWN0Y3hLWWRlWnN1SUtkbEFlV1U2ZzRvZw?oc=5"
     }
    ],
    "published": "2026-07-07T13:30:59+00:00",
    "first_seen": "2026-07-11T03:35:02.416625+00:00",
-   "updated": "2026-12-04T07:48:31.209098+00:00"
+   "updated": "2026-12-16T01:02:13.816148+00:00"
   },
   {
    "id": "ed12e790933a",
@@ -8179,11 +8195,19 @@
     {
      "name": "BigGo Finance",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90Qmk4RkVVdzgzYkxCQWpyTi04czZ4bkFGTVJPLVo0UER6M1JxVTVyY01oeGdMT0t2NVpqNE9LMEswdkJQcXZmbFhkRUR6ZXlYSHZyTml2X1ZQa0pEQVh0bFBuUWdBb1RxNDA2SUlFZm5MT3Bxbmc?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQenJYZWdNZ1l4YW1DTHdhRFhkdUFVaTExWW1ZTV9CdEp3WV9yYXQ1bXZIYmJqU2Q4UkRNVnNRY3R6Sm0xWE4tMTVyQ204My1UUk40WlNpLW5SUkY3emg5Zlc2b3doWUVKZG9yclpjdFI1YTVVdFVuOWo4OGVwZUR5QVo2QVg0MzJ2Y0pNdjdPM08xWE12NjJFSWZn?oc=5"
+    },
+    {
+     "name": "WWLP",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHM3TkhsNlFLRXNWUEdxTG1IbTNEbTBWRXRKZEdFMDFUQnR4U0pPRUhsRmlmMmZUdXZWczE1aG5JN0lGRWxOeGhHMWxtTEVxanpYWFJmVnRBTTBrUEgxNVhCYjk5NmxaUHhlWFExQXdwTk9FYV9jeDRmN2t6RXdDZzJKcnd6QnBnN0lqNGtLVkxoZGE1YkU0WHNEWUdqMy1NQk1WSUtzUWZ5a01vQXF0NWNKbnVFWVVVUWUw0gHAAUFVX3lxTFBLUlJqLUlpN1l3UElBU2pNc3B2WEpYX2JtbTBlam0wMXFmM0FNRlMxTl9MbnBpMjd3a2NEeWprRDQ2SkViLTd1V3J4SEdqQzZ1Snk3OVFZbG5vWU05RThXa01Ba0UzTUtkZDI5TEJ5MmhTZDNBVzZKSDMzRzZsSmo2NlNwaTQ2blF5cGlldGl3NHZpbkJidE9YZGU1aTh0a2VuYS1SZzlkd3l2TDNwOTB4U3VpTDdqWXpxUEZlVll3WA?oc=5"
     }
    ],
    "published": "2026-07-06T13:24:19+00:00",
    "first_seen": "2026-07-14T09:14:21.295930+00:00",
-   "updated": "2026-12-15T04:56:59.020291+00:00"
+   "updated": "2026-12-16T01:02:13.816148+00:00"
   },
   {
    "id": "1d484074c246",
@@ -8216,11 +8240,15 @@
     {
      "name": "Sports Business Journal",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkFlT0tXbENnaHZ6eWNPSkMzYUZqbGcwbTBIbmRHY2w1YTRvNFFTWmJsUEtZMVIxWmVWQy0zbWFMNmZ4MUl3bmR3YjFpdFJDcTY3alpicmdYeEo5eEhVSndSemdsRDFBZnRUMk9ndDVLVVdUSVF0aTVDZjRUNWFOaGJDOEt3NTVfRk94WlhLUDU?oc=5"
+    },
+    {
+     "name": "The Nation",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVdVM3BIbUJTQ2VvVXAzLVhOTjZmWjd1VGJVRFNTZUhOVmtSTEppSUN5SmFMa213dmNZUjRNUGdGdklpMUZER0ZWZXVzWnF3Tk9XbGhlWS16SERhQnpKSHd1TWFrQnR3azd0Ty02bHVXUFUtckJWa3B2U1NSaXkyeU4xNTc1VWdCM0E?oc=5"
     }
    ],
    "published": "2026-07-06T10:31:03+00:00",
    "first_seen": "2026-07-07T15:48:56.059066+00:00",
-   "updated": "2026-07-24T14:06:03.371210+00:00"
+   "updated": "2026-12-16T01:02:13.816148+00:00"
   },
   {
    "id": "71ccb8c70c9a",
