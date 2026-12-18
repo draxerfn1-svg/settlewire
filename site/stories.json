@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T14:55:49.666771+00:00",
+ "generated": "2026-12-18T19:41:28.228306+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -1673,11 +1673,15 @@
     {
      "name": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlJiOW8wTlQtSnZFaUdDc3VoM0trbXVleENGelNDOElNZDNoWnV0SV8xSTVaeGNWNk1yNHhVRmtYbUR0TDZNbEdnV0preDdyeThYX0dzV1FZNTZhdkVyb0x0Q0ZOb1djNWtwZldyTlc4OFJsUXhWVU1YQl9WM2RsMtIBhgFBVV95cUxPWnh2aDRBQmhGcmdCZU1FNkJBN21zYXJXRzJrb0FQRkFIS3RDSXFUb0tPaGpBdXJ1Q2FRTlRXZUhGakNqQWg1cGpVNmZQa0lJZlB0d0UwVHpiLVdLeEJ5M1JZVllYUU9icG5uZDFmV1lUVXpyd3N3RWdyNy1LU3ExcUdWcS1Ddw?oc=5"
+    },
+    {
+     "name": "NEXTPredict",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0xzY0Y5TzA4SjNYaFU4Y1o0QVBmX1ZxZVJTcTBwWTc5aEFJVjI2emFVM2YwYmhSZW1ycVRFVmpsQzNiN3ZnNlJaajlUQ294cmZTdzhXLTFYVjJPZDRPUFUwdHBHenU5elVwcXZReUtzNXVfOVhadExKN1VLNTNCOVZDYmFKWXZyUlY4MkF3?oc=5"
     }
    ],
    "published": "2026-07-13T12:51:27+00:00",
    "first_seen": "2026-07-14T06:21:05.307414+00:00",
-   "updated": "2026-11-25T02:18:15.555234+00:00"
+   "updated": "2026-12-18T19:41:28.228306+00:00"
   },
   {
    "id": "c52d38128602",
@@ -3689,11 +3693,15 @@
     {
      "name": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckN1cC1ZeDlaZkhnY0QyajZhaWhIV2Nlb1dWbHItTVBQS25tZ1lhU1lQY2VVNURNeXNLY3A2d2xrTFpPam5vRmIxbnlaeW51eTEwMzN5V3lHX0l2UXppckttQkgzUUs0T1RPVHNOdjdtSmVRaDU4WE9Cak1yV05KYV80V3J2VDcwX2JTS1FBRWZVWlNfRklqZXVvOG1YT01fVUptX0o5NlRRVnpfUVVoUlZ1SktrVmd3MVhWZldzNE5LSlotV0t3Nl9ET0k5QQ?oc=5"
+    },
+    {
+     "name": "Chiefs Wire",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORzlzZnk2U0RLZmdCekx1dXJNcUtLT1NqTXhaYlBMQ2JTMjUwdW55UnRxYjlzWDItZFVsSFhhVUtzR0FPMHVoaUVSem9kQjVaTl9GY2RaZUNFMmplUW02YlkteVRISlNqOUJEWFlVMnNvYTg5T3dJOXcwZGJtbHdKUmRCcGhBNGdkcXdWRlloSXZQVFNSeXdrYVJ5T3YxaXI1bGpzM1NxX1hOc0Y2c0tTZDRJamh1LTFtaHlTQUlzTFpULWNJejFSQQ?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-12-18T08:02:45.453653+00:00"
+   "updated": "2026-12-18T19:41:28.228306+00:00"
   },
   {
    "id": "0741dc215b0c",
