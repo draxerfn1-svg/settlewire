@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:26:21.342282+00:00",
+ "generated": "2026-12-25T10:16:27.774072+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -6630,11 +6630,15 @@
     {
      "name": "NEXTPredict",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPblZONkZUYnRjNm9oM3hReUFoTzVQMVNsS2h2QWpqUWlEVXlORlN0OGVEeE0tNWJZbVlUaHQzejRFbkd0M016RXYwQkFDVEdBNFltQXlWWVlCV0kyZ0F0SjBZM0Z1VHNhZTVkRk9QeUdmSUdNQ3R4aWViNDBjRjJ3bW55WnVHM0IxSlp0dC1WUFJ3RDAtWkNPZQ?oc=5"
+    },
+    {
+     "name": "Coinbase",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10YzlmbThLVkxmSjg5LW93Y28ybXlHc0sxWHQxdG5JYlJudjU0UHg4OTNZa3ZHeUJuMXdWS0VwMjAxRHpKTWxpc1RPYjVKaWFYRmVPdW1NU1dTUkNGZkR5Ui1rNnNPZm9mTGZiMkRNRm40MGNqRlE?oc=5"
     }
    ],
    "published": "2026-07-07T16:36:49+00:00",
    "first_seen": "2026-07-08T17:48:48.993577+00:00",
-   "updated": "2026-12-23T14:50:43.377319+00:00"
+   "updated": "2026-12-25T10:16:27.774072+00:00"
   },
   {
    "id": "cb28880381d1",
