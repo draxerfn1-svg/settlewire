@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:01:24.029870+00:00",
+ "generated": "2026-12-30T14:05:43.831623+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -5327,9 +5327,15 @@
     "url": "https://www.coindesk.com/markets/2026/07/08/polymarket-bets-on-u-s-marketing-blitz-to-win-back-trust-after-4-year-ban-report"
    },
    "source_title": "Polymarket bets on U.S. marketing blitz to win back trust after 4-year ban: Report",
-   "also": [],
+   "also": [
+    {
+     "name": "Rutland Herald",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2stb0ZlVjZZNms2ZVFVbEFyb2FidTVXODM4NjB6V3puOUFZOHdpb3NjeGNjcy1QTGN3d1ZBQ1g2YnpVdDNBb3VqdWNFS2Q4QVM4aGdYUzBkTTBmZnlYNmF2Y0k0MVc3QUxsbXhJeDZKeXl5WmZqYmxqWXNQZWxPV0RiY3hfb1lCSVB4clk0WkFBVUctOTNHdk51dGVjbk52TXVxRzdQVGluTEYyT2hz?oc=5"
+    }
+   ],
    "published": "2026-07-08T15:58:40+00:00",
-   "first_seen": "2026-07-09T16:08:11.687335+00:00"
+   "first_seen": "2026-07-09T16:08:11.687335+00:00",
+   "updated": "2026-12-30T14:05:43.831623+00:00"
   },
   {
    "id": "d8b5632bcd3f",
@@ -5843,11 +5849,15 @@
     {
      "name": "River Journal Online",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd0ZrdkxrMHYzeW9EUTdiUEZVZ2dOVUlVSDF3akdYMnVoSHpLMURXVjBieUdyOFcwRTByZ0dYcG1JZDJESTFmcWdzSnNQYUtZYUR6S1d3RllZT0FGTXUwenVxSEU5MkJHVkJXTVEtU0U2cXE2LTVIaFpIRTNpZkRYcWFGYzFRRmRfdWc1RWZqZWJUVWtFYTktT0xLcjh0UnRkTE5MNXZrclp1SU94ZHJTOUFldC1UaW8tdGF5UmFVT3QyU00?oc=5"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rTTQwSnE4RHR6V3dTcElDbXc3STRFeWk0R25fRHFaUm53R3N4WWtLaTdhZ0JLNkEwVVFNZWl5YXM5SGFWQWN1bk1CVndfenQ1cTctMGV2dUU0TG1Ta192aFJjbEIxMnp6SnNCejdDN21RVEpKNG13cWU2MmY?oc=5"
     }
    ],
    "published": "2026-07-08T09:22:23+00:00",
    "first_seen": "2026-07-08T23:20:15.983884+00:00",
-   "updated": "2026-12-23T14:50:43.377319+00:00"
+   "updated": "2026-12-30T14:05:43.831623+00:00"
   },
   {
    "id": "9d7489a4cbaa",
