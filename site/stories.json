@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T09:16:48.410509+00:00",
+ "generated": "2026-12-31T17:50:24.680044+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -3749,11 +3749,15 @@
     {
      "name": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0NFdm1Yck5aak03Sk4yZzNZUTVRenJZakI1T21RRzVUN3dXQVZVYTBNQlA2S1Nfd3RCQnFHVEJrU3JNSmxPTjh5b2MyenIweG55YmNrWHpBMHBfX2FseG9ZcHJoVHZpcF8zcllobGl2Qk5ZTnMtXzRZVDdqamF3ZVhlV0tDQXRvbVlTbDhldGhRX00wTERmWjVYRkg2OUN3d1BBUHduUk9NNlB3OFgxeHF3MHRzR1B1cTJV?oc=5"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM210YmRDMjFYT25OUUszdEhfaU5aU2ludGJwUFZOLUpKUWJsNHczT1FhWnVfb3R3aVVBUnZ0aU9kYXd2cjc0X3pKeGNhclVONkd6S1lZOXVZZEwzWm1fM1RQWnBkYmtGNWVBTUJoOWJzd1djSS1peENCTHRGSDByTjNoVzZyM0d4cUFNSlFrc3JMQko3UWRsb3JvWGpHa0ZwcVE?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-12-30T23:44:29.056197+00:00"
+   "updated": "2026-12-31T17:50:24.680044+00:00"
   },
   {
    "id": "0741dc215b0c",
