@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:50:24.680044+00:00",
+ "generated": "2026-12-31T23:27:17.372728+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -3753,11 +3753,15 @@
     {
      "name": "USA Today",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM210YmRDMjFYT25OUUszdEhfaU5aU2ludGJwUFZOLUpKUWJsNHczT1FhWnVfb3R3aVVBUnZ0aU9kYXd2cjc0X3pKeGNhclVONkd6S1lZOXVZZEwzWm1fM1RQWnBkYmtGNWVBTUJoOWJzd1djSS1peENCTHRGSDByTjNoVzZyM0d4cUFNSlFrc3JMQko3UWRsb3JvWGpHa0ZwcVE?oc=5"
+    },
+    {
+     "name": "Florida Today",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RpdFBkSnhWUjJfV1l0WUpQZ2wzdE1vcU96c2JKNWE2NXBUcGQ4STNPWUJSa055LWtpbzUxNEMzQ19TMUlhbFk0el9vdlEwZnZuMFRVblFvZzljMWFwX3lXRzRkdTN3Z0d6UEpnMUpmbEh3SFpvUk9udVp0XzV4djFfMWFZVkxidHhZeE1XNEQ0TnVqczk5SVhxVE84VEpfb3Jrc21WWQ?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-12-31T17:50:24.680044+00:00"
+   "updated": "2026-12-31T23:27:17.372728+00:00"
   },
   {
    "id": "0741dc215b0c",
