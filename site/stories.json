@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T01:38:56.599926+00:00",
+ "generated": "2026-12-31T09:16:48.410509+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -2071,11 +2071,15 @@
     {
      "name": "MassLive",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEhROTVOeW9HdXZTczQ4MGFtb2o0TzczZEhyM2k4Z3lnWUVUMGhEZTRvN3I5RzJXdGRKVzZGcVdjd1k0ZTUwMV9wR3o5QXRsbndJck5hSzNtcU1qTVBlb1BpdFZZQ2VrUmJXMFJEOGVnODUwLVBKQ24xUmhGemxDZlpSc2g4eFVhd09Mc2g1VFpubDFJeEc2NTZ6VnVSMjc3S1U3M0hITkVhMnpKV09RLWlfbw?oc=5"
+    },
+    {
+     "name": "OregonLive.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeDhBNEIzWHJqQXp1d0Yxd0ktbEdaOXBiXzd3d2x1TFpSYjlvTVlqRXNySUNwMmVNX1NFVVROTlFua1R4bzZ3R1RvdzhBNkNuMHN3X0ExUllwN2FoUnlvV09DbTY4N3oySGk3ZzRLcU00STBMbEFIbDF2UnNsN3EyOFl4Ull3ME16bVFtem1DRndMM1lIWVQyeERGaGlQZWNpbmxhSjNMcVZtd2dvNC1jN1d4NTh1bmM?oc=5"
     }
    ],
    "published": "2026-07-13T01:03:05+00:00",
    "first_seen": "2026-07-13T21:09:22.780568+00:00",
-   "updated": "2026-12-31T01:38:56.599926+00:00"
+   "updated": "2026-12-31T09:16:48.410509+00:00"
   },
   {
    "id": "aa57d70d1811",
@@ -4459,11 +4463,15 @@
     {
      "name": "oklahoma.gov",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQmtyeTB6bzFUdFNnTU9tMDZKQmVyNUVxTTF0LVNQQm9XQll6VVJwLWFQSWpXOU5GWTA3QXVjM05MRHJwWE1FamF5endmUVNTVnlHMXZ6WmdVVUFLb3BjVlpyeWRqNmJLQWlGUlVZRVk1X1BTRHBlVG9OcVYxNTdURTBzNFdJa1ZlemVMR0tnQ243TzU1QWQzak5vcDJrZWxOOEZpMExWeVBpLU1STHZYRmtxOGRGVGczS0xEcVozNkkwQ1hXRUxGaFpnUC1RZldvWGo1Nnpn?oc=5"
+    },
+    {
+     "name": "Briefs Finance",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFZGbDJYNDR6aFdWVXBnZjEzQ1MzenhFckdfek52OVFhSEc2RTBpbUo3UjNPdGdBdnQ4Q2d4YU5lSmZRY2NLQXJLSU9wUlBmTHZhVGNrY2E2ZXFoa2trak5GQzBQMlY1WFh0MWFsN1gtU2dOQVJBWTRpcFRYMnNFV0dwRmhMbmhZOXgzOA?oc=5"
     }
    ],
    "published": "2026-07-09T19:57:00+00:00",
    "first_seen": "2026-07-10T17:56:54.895553+00:00",
-   "updated": "2026-12-17T02:15:48.761806+00:00"
+   "updated": "2026-12-31T09:16:48.410509+00:00"
   },
   {
    "id": "5f8facee2c9f",
@@ -5310,11 +5318,15 @@
     {
      "name": "Bloomberg Law News",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1VJeDF2Vk84bmdHVkNKMlBtdEtYRHp3anR2NmN0bEF4TDF2WnJieDdncmN3bzNkS1FoU0o5T09xdGl2NXlHcU1ZNU9ZdmZ0U3lVV0xLbThwc3owbkNxZVhFSmp5endnUTA0R3llcnJELS1lNGM2NWVzUC1kNmgyXzFpZmRzNkZnWlVGb1F0TWNCaks2azBmN1ZHcXprX0E?oc=5"
+    },
+    {
+     "name": "Legal US Poker Sites",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUtBcEEwTl85bmxFX19HVkNHYk4yTnNveDh0RzE2OURIMWpaNVhQYXFpV0V5d21TWHo4RXNaODVXc3AtUFRMbVVrNV9NRFdKUjZQWXVzZ0ZtLWUyOTV0VFk5aFJSMUhQOUw2QXdlbE9CcFJyYXI0emlZMTJEeTRxSzdTR1ByQXhWaGc?oc=5"
     }
    ],
    "published": "2026-07-08T16:48:00+00:00",
    "first_seen": "2026-07-09T16:08:11.687335+00:00",
-   "updated": "2026-09-24T19:02:43.940052+00:00"
+   "updated": "2026-12-31T09:16:48.410509+00:00"
   },
   {
    "id": "9c624e950b31",
