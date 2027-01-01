@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:44:43.328561+00:00",
+ "generated": "2027-01-01T22:09:42.894568+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -3765,11 +3765,19 @@
     {
      "name": "The Evening Sun",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFNBbFRGNWdETlJ3M3hWaVZXTzRESTN3eFhtc0xDaF81T3hRdE43Nzg3UXNYd0lrMWhLYmhzcUZoYlc4ZUdiUFFrSjZGMTc2ekZUZ1JZQmhUZnJUSVVUOU1hNkVzbzVkbDBXWWtnRFczcy13UmVnMFdqODRKMGozSnFnVGxxN1hYMVlZSTJXSmpJckt6TWNPWFlnamJPUEROV3V2VVV3VTQ?oc=5"
+    },
+    {
+     "name": "El Paso Times",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPclNyNXVRZTJUMXZDZVVzUnlvU2tMb1VZR0dLVjJNLURObUd4SzZuMGlYb2FFX3o2TUdvdlVIMkE1aW4zY0hSbnJ5OUxMOE9PNW5qa2l2RHl6ZnBVeWdfR1lSamJodW1yajlNWHU3MER4UTVZVHR0b0I3d05ab2ZtZmwwTEtISWdPeGt5MXlkcHVTSUhkLTNacDFDVEc0OHVuQmx0TVB6aTJGVjJtcE8zejJWcjhYb3ZC?oc=5"
+    },
+    {
+     "name": "Crossing Broad",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYUtQRVBmZGJkZk04Z3JuTUo5c180NlNwRk5lZkloc0o3UGJDMVJTZHR2VGd4U1BONWdKVjlxMlY5ejQzNHl2VXFvcGhLNVdiSjdqTkZfb0VPams0Qy1RMm1vRFlHNEJIRVhDU1dQYUhtU19PbEZWcXRQLTgydFpBUXoyeExPelVNMk9vcnNEV2NRNFhyamNaQk1ldU9NSzB5U3A5M29sdjdLOFpqbXRHOHV3X3hOS0F2ZkE?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2027-01-01T15:44:43.328561+00:00"
+   "updated": "2027-01-01T22:09:42.894568+00:00"
   },
   {
    "id": "0741dc215b0c",
