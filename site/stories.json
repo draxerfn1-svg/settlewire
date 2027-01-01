@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:36:46.862550+00:00",
+ "generated": "2027-01-01T15:44:43.328561+00:00",
  "stories": [
   {
    "id": "ca1d8c616fa4",
@@ -3757,11 +3757,19 @@
     {
      "name": "Florida Today",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RpdFBkSnhWUjJfV1l0WUpQZ2wzdE1vcU96c2JKNWE2NXBUcGQ4STNPWUJSa055LWtpbzUxNEMzQ19TMUlhbFk0el9vdlEwZnZuMFRVblFvZzljMWFwX3lXRzRkdTN3Z0d6UEpnMUpmbEh3SFpvUk9udVp0XzV4djFfMWFZVkxidHhZeE1XNEQ0TnVqczk5SVhxVE84VEpfb3Jrc21WWQ?oc=5"
+    },
+    {
+     "name": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbEhNeldwUU5SMUcwcDM5d0ZpeUt0M2lUOTFxSnJjQWl1TmVJdWp3N0JTSHZDM3pXdVFJb2tuYVg0elppckg1eGVaZW4yUmdGNkc4c1lUQUl6eEtVQVJMLWY1dTB6eW1xWkVJQm1iaUhFTE13LTducGdCaFc4VGdvNHRiS0JKcW9vOW1vcHhmRk9nX180c2lXYUdCQ19lUldDVVlqTklyM2stQ3ZHNXo3OTBEVExuNE00bGJ2N2JMd04yNlVFaWt3Wm9lVjU0cUU1czRkdDdR?oc=5"
+    },
+    {
+     "name": "The Evening Sun",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFNBbFRGNWdETlJ3M3hWaVZXTzRESTN3eFhtc0xDaF81T3hRdE43Nzg3UXNYd0lrMWhLYmhzcUZoYlc4ZUdiUFFrSjZGMTc2ekZUZ1JZQmhUZnJUSVVUOU1hNkVzbzVkbDBXWWtnRFczcy13UmVnMFdqODRKMGozSnFnVGxxN1hYMVlZSTJXSmpJckt6TWNPWFlnamJPUEROV3V2VVV3VTQ?oc=5"
     }
    ],
    "published": "2026-07-10T12:00:00+00:00",
    "first_seen": "2026-07-10T21:15:53.877058+00:00",
-   "updated": "2026-12-31T23:27:17.372728+00:00"
+   "updated": "2027-01-01T15:44:43.328561+00:00"
   },
   {
    "id": "0741dc215b0c",
